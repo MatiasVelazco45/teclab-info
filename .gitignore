@@ -1,0 +1,21 @@
+# Ignorar carpeta gigante de materiales locales (se accede vía Google Drive en producción)
+materiales-assets/
+Carpetas Teclab/
+
+# Ignorar dependencias de Node.js
+node_modules/
+package-lock.json
+
+# Ignorar archivos del entorno y temporales
+.env
+.playwright-cli/
+.playwright-mcp/
+output/
+.gemini/
+scratch/
+test_playwright.js
+test_lead_register.js
+find_phone_in_html.js
+
+# Ignorar base de datos de test local si se desea (opcional, pero la mantendremos si quieren probarla primero en github)
+# data-materiales.js

@@ -1,0 +1,18 @@
+{
+  "name": "remotion-teclab-carreras",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "preview": "remotion studio src/index.jsx",
+    "render": "remotion render src/index.jsx TeclabCarreras out/teclab-carreras.mp4 --codec=h264 --concurrency=4",
+    "render:social": "remotion render src/index.jsx TeclabCarrerasSocial out/teclab-carreras-social.mp4 --codec=h264 --concurrency=4",
+    "render:png": "remotion still src/index.jsx TeclabCarreras out/frame.png --frame=180"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "jimp": "^1.6.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  }
+}

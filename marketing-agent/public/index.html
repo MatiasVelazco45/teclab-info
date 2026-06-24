@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teclab | Agente Autónomo de Admisiones</title>
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Background Glowing Orbs -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="brand">
+      <span class="logo-text">TECLAB</span>
+      <span class="badge">AI MARKETING AGENT</span>
+    </div>
+    <div class="header-status">
+      <span class="status-dot online"></span>
+      <span class="status-text">Agente Teo Activo</span>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="main-container">
+    
+    <!-- Left Section: Careers Grid -->
+    <section class="explorer-section">
+      <div class="section-header">
+        <h1>Explora tu Futuro Profesional</h1>
+        <p class="subtitle">Tecnicaturas oficiales de 2 años, 100% online y co-creadas con empresas líderes.</p>
+        
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">Todas</button>
+          <button class="filter-btn" data-filter="tech">Tecnología</button>
+          <button class="filter-btn" data-filter="business">Negocios y Gestión</button>
+          <button class="filter-btn" data-filter="comms">Comunicación</button>
+        </div>
+      </div>
+      
+      <!-- Partner Panel -->
+      <div class="partner-panel">
+        <span class="partner-title">Empresas Co-creadoras:</span>
+        <div class="partner-tags">
+          <span class="partner-tag">Google</span>
+          <span class="partner-tag">AWS Academy</span>
+          <span class="partner-tag">Cisco Networking</span>
+          <span class="partner-tag">Avenga</span>
+          <span class="partner-tag">HubSpot</span>
+          <span class="partner-tag">Microsoft</span>
+        </div>
+      </div>
+
+      <!-- Careers Catalog -->
+      <div class="careers-grid" id="careers-grid">
+        <!-- Cards will be populated by JS -->
+      </div>
+    </section>
+
+    <!-- Right Section: Chat Widget -->
+    <section class="chat-section">
+      <div class="chat-container">
+        
+        <!-- Chat Header -->
+        <div class="chat-header">
+          <div class="agent-avatar">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <div class="agent-info">
+            <h3>Teo</h3>
+            <p>Asesor de Admisiones Inteligente</p>
+          </div>
+          <button class="clear-chat-btn" id="clear-chat" title="Reiniciar conversación">
+            <i class="fa-solid fa-rotate-right"></i>
+          </button>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-messages" id="chat-messages">
+          <div class="message agent">
+            <div class="message-bubble">
+              ¡Hola! Soy **Teo**, tu asesor de admisiones de Teclab. Estoy aquí para ayudarte a elegir la carrera ideal para tu perfil, responder a tus preguntas e inscribirte en nuestro sistema. 
+              <br><br>
+              ¿Hay alguna carrera que te llame la atención o quieres que te ayude a descubrirla?
+            </div>
+          </div>
+        </div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator" id="typing-indicator">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- Chat Input -->
+        <div class="chat-input-area">
+          <input type="text" id="chat-input" placeholder="Escribe un mensaje aquí..." autocomplete="off">
+          <button id="send-btn" class="send-btn">
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lead Modal/Notification -->
+  <div class="lead-overlay" id="lead-overlay">
+    <div class="lead-modal">
+      <div class="spinner-container">
+        <div class="spinner"></div>
+      </div>
+      <h2>Procesando Inscripción</h2>
+      <p>El agente autónomo está registrando tu lead en HubSpot y creando tu ficha de preinscripción en el Portal Administrativo...</p>
+      <div class="steps-log" id="steps-log">
+        <div class="step-item" id="step-hubspot"><i class="fa-solid fa-circle-notch fa-spin"></i> Registrando en Formulario Expo (Hubspot)...</div>
+        <div class="step-item" id="step-portal"><i class="fa-solid fa-circle-notch fa-spin"></i> Creando preinscripción en Portal Administrativo...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success Notification -->
+  <div class="success-overlay" id="success-overlay">
+    <div class="success-modal">
+      <div class="success-icon">
+        <i class="fa-solid fa-circle-check"></i>
+      </div>
+      <h2>¡Inscripción Exitosa!</h2>
+      <p>Tus datos se registraron correctamente. Ya eres postulante oficial y un asesor comercial te contactará en breve.</p>
+      <button class="close-btn" id="close-success">Entendido</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
